@@ -20,12 +20,12 @@ Serviços: agendamento de consultas e exames, organização financeira doméstic
 
 | Funcionalidade | Situação |
 |---|---|
-| Login e perfis (cliente, assistente, gestor, administrador) | Publicado, a testar |
-| Modelo de dados, regras de negócio e ações do serviço | Publicado, a testar |
-| Início do cliente e nova solicitação | Publicado, a testar |
-| Cadastro de cliente e assistente | Publicado, a testar |
-| Detalhe da solicitação, comentários e anexos | Publicado, a testar |
-| Painel do assistente | Publicado, a testar |
+| Login e perfis (cliente, assistente, gestor, administrador) | Publicado e testado; ajustes pendentes |
+| Modelo de dados, regras de negócio e ações do serviço | Publicado e testado; ajustes pendentes |
+| Início do cliente e nova solicitação | Publicado e testado; ajustes pendentes |
+| Cadastro de cliente e assistente | Publicado e testado; ajustes pendentes |
+| Detalhe da solicitação, comentários e anexos | Publicado e testado; ajustes pendentes |
+| Painel do assistente | Publicado e testado; ajustes pendentes |
 | Painel do gestor com indicadores | A fazer |
 | Agenda com componente do Forge (calendário) | A fazer |
 
@@ -70,4 +70,23 @@ Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores �
 
 ## Como testar
 
-A preencher quando os dados de teste estiverem prontos.
+1. Ter um usuário de cada perfil no ambiente (os acessos são entregues à parte, não ficam no repositório).
+2. **Gestor:** em Cadastros, registrar um cliente e um assistente.
+3. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar.
+4. **Cliente:** abrir o detalhe da solicitação e comentar.
+5. **Assistente:** no painel, abrir a solicitação, mudar o status e responder.
+
+## Testes e ajustes
+
+Primeiro teste em 23/12/2026. Problemas encontrados, ainda não corrigidos:
+
+- Cadastros: o campo de usuário fica fora dos formulários e não há botão para desativar.
+- Cadastros: o mesmo usuário pode ser registrado como cliente e como assistente.
+- Clique duplo em salvar pode criar registros repetidos.
+- A primeira gravação após um tempo parado pode exceder o tempo limite.
+- O campo de anexo mostra o texto do botão repetido.
+
+## Limitações conhecidas
+
+- O bloqueio de acesso aos registros de outros clientes é feito nas telas; as entidades do Core permitem leitura por usuários autenticados.
+- A marca de solicitação atrasada é atualizada uma vez por dia.
