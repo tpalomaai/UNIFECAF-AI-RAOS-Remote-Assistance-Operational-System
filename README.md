@@ -22,9 +22,10 @@ Serviços: agendamento de consultas e exames, organização financeira doméstic
 |---|---|
 | Login e perfis (cliente, assistente, gestor, administrador) | Publicado, a testar |
 | Modelo de dados, regras de negócio e ações do serviço | Publicado, a testar |
-| Início do cliente e nova solicitação | Em desenvolvimento |
-| Detalhe da solicitação, comentários e anexos | A fazer |
-| Painel do assistente | A fazer |
+| Início do cliente e nova solicitação | Publicado, a testar |
+| Cadastro de cliente e assistente | Publicado, a testar |
+| Detalhe da solicitação, comentários e anexos | Em desenvolvimento |
+| Painel do assistente | Em desenvolvimento |
 | Painel do gestor com indicadores | A fazer |
 | Agenda com componente do Forge (calendário) | A fazer |
 
