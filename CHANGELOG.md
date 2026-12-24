@@ -1,0 +1,27 @@
+# Histórico de versões
+
+Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
+
+- **MAIOR:** `1.0.0` é a versão entregue na disciplina.
+- **MENOR:** funcionalidade ou tela nova.
+- **CORREÇÃO:** ajuste de erro ou de visual, sem funcionalidade nova.
+
+Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
+
+## 0.2.1 — 24/12/2026
+`AIRAOS` revisão 16 · `AIRAOS_Core` revisão 4
+
+- Correção: o administrador passa do login e entra em Cadastros.
+
+## 0.2.0 — 24/12/2026
+`AIRAOS` revisão 15 · `AIRAOS_Core` revisão 4
+
+- Cadastro em abas, com desativar e reativar.
+- Bloqueio de perfil duplo (cliente e assistente).
+- Proteção contra clique duplo e tempo limite de 30 segundos.
+- Botão único de anexo e novo layout da nova solicitação.
+
+## 0.1.0 — 23/12/2026
+
+- Primeira publicação: login por perfil, cadastro, nova solicitação, detalhe e painel do assistente.
+- Tema próprio e imagens.
