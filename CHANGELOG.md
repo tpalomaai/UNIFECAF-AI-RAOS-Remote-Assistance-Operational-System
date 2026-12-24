@@ -8,6 +8,10 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.4.0 — 24/12/2026
+
+- Painel do gestor com o gráfico de solicitações por status, montado no ODC Studio.
+
 ## 0.3.0 — 24/12/2026
 `AIRAOS` revisão 17 · `AIRAOS_Core` revisão 4
 
