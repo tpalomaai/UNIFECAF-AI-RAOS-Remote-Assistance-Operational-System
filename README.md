@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Em desenvolvimento. Este README descreve o estado em 23/12/2026.
+> Em desenvolvimento. Este README descreve o estado em 24/12/2026.
 
 ## Problema
 
@@ -20,12 +20,13 @@ Serviços: agendamento de consultas e exames, organização financeira doméstic
 
 | Funcionalidade | Situação |
 |---|---|
-| Login e perfis (cliente, assistente, gestor, administrador) | Publicado e testado; ajustes pendentes |
-| Modelo de dados, regras de negócio e ações do serviço | Publicado e testado; ajustes pendentes |
-| Início do cliente e nova solicitação | Publicado e testado; ajustes pendentes |
-| Cadastro de cliente e assistente | Publicado e testado; ajustes pendentes |
-| Detalhe da solicitação, comentários e anexos | Publicado e testado; ajustes pendentes |
-| Painel do assistente | Publicado e testado; ajustes pendentes |
+| Login por perfil (cliente, assistente, gestor, administrador) | Publicado; entrada do administrador corrigida em 24/12 |
+| Modelo de dados, regras de negócio e ações do serviço | Publicado |
+| Início do cliente e nova solicitação | Publicado |
+| Cadastro em abas, com desativar e reativar | Publicado em 24/12, a testar |
+| Detalhe da solicitação, comentários e anexos | Publicado |
+| Painel do assistente | Publicado |
+| Portal do administrador (assistentes, clientes, solicitações) | Em construção |
 | Painel do gestor com indicadores | A fazer |
 | Agenda com componente do Forge (calendário) | A fazer |
 
@@ -47,6 +48,8 @@ A interface lê as entidades do Core; toda gravação passa por *service actions
 - A prioridade é definida automaticamente pelo prazo.
 - Solicitações são canceladas, nunca apagadas.
 - O cliente vê apenas os próprios registros.
+- Cada usuário tem no máximo um perfil ativo entre cliente e assistente.
+- Cadastros são desativados, nunca apagados.
 - O pagamento é simulado; o app não movimenta dinheiro nem guarda senhas.
 
 ## Automação
@@ -71,22 +74,26 @@ Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores �
 ## Como testar
 
 1. Ter um usuário de cada perfil no ambiente (os acessos são entregues à parte, não ficam no repositório).
-2. **Gestor:** em Cadastros, registrar um cliente e um assistente.
-3. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar.
+2. **Gestor:** em Cadastros, registrar um cliente e um assistente.3. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar.
 4. **Cliente:** abrir o detalhe da solicitação e comentar.
 5. **Assistente:** no painel, abrir a solicitação, mudar o status e responder.
+6. **Administrador:** entrar, abrir Cadastros, desativar e reativar um cadastro.
 
 ## Testes e ajustes
 
-Primeiro teste em 23/12/2026. Problemas encontrados, ainda não corrigidos:
+Primeiro teste em 23/12/2026. Ajustes publicados em 24/12/2026, **ainda a testar**:
 
-- Cadastros: o campo de usuário fica fora dos formulários e não há botão para desativar.
-- Cadastros: o mesmo usuário pode ser registrado como cliente e como assistente.
-- Clique duplo em salvar pode criar registros repetidos.
-- A primeira gravação após um tempo parado pode exceder o tempo limite.
-- O campo de anexo mostra o texto do botão repetido.
+| Problema encontrado | Ajuste |
+|---|---|
+| Campo de usuário fora dos formulários e sem opção de desativar | Abas Cliente e Assistente, com desativar e reativar |
+| Mesmo usuário como cliente e como assistente | Bloqueio de perfil duplo |
+| Clique duplo criava registros repetidos | Botões desabilitados durante o envio |
+| Primeira gravação podia exceder o tempo limite | Tempo limite de 30 segundos |
+| Botão de anexo repetido | Um único botão |
+| Administrador não passava do login | Login reconhece o papel Administrador |
 
 ## Limitações conhecidas
 
 - O bloqueio de acesso aos registros de outros clientes é feito nas telas; as entidades do Core permitem leitura por usuários autenticados.
 - A marca de solicitação atrasada é atualizada uma vez por dia.
+- A opção vazia de alguns seletores ainda não mostra o texto "Selecione".
