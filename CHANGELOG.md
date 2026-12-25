@@ -8,6 +8,10 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.4.1 — 25/12/2026
+
+Banner, menu e título Dashboard no painel do gestor, seguindo o wireframe.
+
 ## 0.4.0 — 24/12/2026
 
 - Painel do gestor com o gráfico de solicitações por status, montado no ODC Studio.
