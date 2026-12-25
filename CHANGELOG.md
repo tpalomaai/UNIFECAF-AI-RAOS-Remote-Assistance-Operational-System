@@ -8,6 +8,13 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.5.0 — 25/12/2026
+`AIRAOS` revisão 24 · `AIRAOS_Core` revisão 5
+
+- Novo cliente numa tela própria, com cadastro num passo só: o gestor informa nome, sobrenome e e-mail, e o app cria o usuário com o perfil de cliente.
+- As listas de clientes mostram também quem ainda não criou a senha.
+- Falta: e-mail de boas-vindas e tela para definir a senha.
+
 ## 0.4.1 — 25/12/2026
 
 Banner, menu e título Dashboard no painel do gestor, seguindo o wireframe.
