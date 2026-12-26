@@ -8,6 +8,14 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.7.0 — 26/12/2026
+`AIRAOS` revisão 28 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
+
+- **Agenda do cliente** com calendário semanal (componente `EventCalendar` 1.6.0 do Forge), próximos compromissos e formulário para criar, editar e excluir. Criar e editar testados; excluir ainda não.
+- **Fluxo principal testado:** o cliente cria a solicitação, o assistente muda o status e o cliente vê o novo status.
+- Banner do painel do assistente com números legíveis.
+- Pendente: a tela **Definir senha** segue sem teste; listas de seleção ainda começam com `0`.
+
 ## 0.6.0 — 26/12/2026
 `AIRAOS` revisão 26 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
 
