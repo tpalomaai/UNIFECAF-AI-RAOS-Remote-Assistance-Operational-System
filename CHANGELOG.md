@@ -8,6 +8,14 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.8.0 — 27/12/2026
+`AIRAOS` revisão 29 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
+
+- Tela **Novo assistente** num passo só, no mesmo modelo do Novo cliente.
+- Menu do gestor com **Novo cliente** e **Novo assistente**.
+- Prioridade automática pelo prazo testada (Alta, Média e Baixa).
+- Pendente: cadastrar um assistente pela tela nova ainda não foi testado.
+
 ## 0.7.0 — 26/12/2026
 `AIRAOS` revisão 28 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
 

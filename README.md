@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Versão 0.7.0, em 26/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+> Versão 0.8.0, em 27/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
 
 ## Problema
 
@@ -26,6 +26,7 @@ Serviços: agendamento de consultas e exames, organização financeira doméstic
 | Assistente | Painel com as solicitações e mudança de status | Testado |
 | Gestor | Dashboard com gráfico de solicitações por status | Publicado |
 | Gestor | Cadastro de cliente num passo só | Testado |
+| Gestor | Cadastro de assistente num passo só, com desativar e reativar | Publicado; cadastro **ainda não testado** |
 | Cliente novo | Definir a própria senha com código enviado por e-mail | Publicado, **ainda não testado** |
 
 ## Fluxo principal
