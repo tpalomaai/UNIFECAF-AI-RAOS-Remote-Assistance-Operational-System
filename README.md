@@ -82,7 +82,7 @@ Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 
 | Automação | Situação |
 |---|---|
-| Prioridade automática pelo prazo | Publicada |
+| Prioridade automática pelo prazo (Alta até 2 dias, Média de 3 a 7, Baixa acima de 7) | Testada |
 | Criação do usuário e do perfil no cadastro do cliente | Testada |
 | E-mail com código para definir a senha | Publicado, não testado |
 | Timers diários (solicitações atrasadas e lembrete de compromisso) | Publicados, não testados |
