@@ -8,6 +8,12 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.6.0 — 26/12/2026
+`AIRAOS` revisão 26 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
+
+- Arquitetura em três camadas: nova biblioteca `AIRAOS_Foundation`, com o bloco `StatusPill` (usado na lista de clientes) e a ação `DataHoraJapao`.
+- Publicada a tela **Definir senha** e os e-mails de código e boas-vindas. **Ainda não testados.**
+
 ## 0.5.0 — 25/12/2026
 `AIRAOS` revisão 24 · `AIRAOS_Core` revisão 5
 
