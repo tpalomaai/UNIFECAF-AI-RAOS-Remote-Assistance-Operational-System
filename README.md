@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Em desenvolvimento. Este README descreve o estado em 24/12/2026.
+> Versão 0.7.0, em 26/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
 
 ## Problema
 
@@ -12,35 +12,61 @@ O público são brasileiros que moram no Japão, a maioria trabalhadores de fáb
 
 ## Solução
 
-Um serviço de assistente pessoal remoto: um só lugar para pedir o serviço, acompanhar o andamento e receber avisos.
+Um serviço de assistente pessoal remoto: um só lugar para pedir o serviço, acompanhar o andamento e organizar compromissos.
 
 Serviços: agendamento de consultas e exames, organização financeira doméstica, compras e entregas, burocracias, agenda e lembretes.
 
 ## Funcionalidades
 
-| Funcionalidade | Situação |
+| Perfil | Funcionalidade | Situação |
+|---|---|---|
+| Todos | Login com acesso por perfil | Publicado |
+| Cliente | Nova solicitação, detalhe, comentários e anexos | Publicado; criação testada |
+| Cliente | Agenda com calendário semanal e próximos compromissos | Testado criar e editar; excluir ainda não |
+| Assistente | Painel com as solicitações e mudança de status | Testado |
+| Gestor | Dashboard com gráfico de solicitações por status | Publicado |
+| Gestor | Cadastro de cliente num passo só | Testado |
+| Cliente novo | Definir a própria senha com código enviado por e-mail | Publicado, **ainda não testado** |
+
+## Fluxo principal
+
+1. O cliente abre a solicitação, escolhe categoria, prazo e assistente.
+2. O sistema define a prioridade pelo prazo.
+3. O assistente atende e muda o status.
+4. O cliente acompanha o andamento. Depois de iniciada, a solicitação não pode mais ser editada nem cancelada por ele.
+
+## Prints
+
+Todos com dados fictícios.
+
+| Cliente cria a solicitação | Assistente muda o status |
 |---|---|
-| Login por perfil (cliente, assistente, gestor, administrador) | Publicado; entrada do administrador corrigida em 24/12 |
-| Modelo de dados, regras de negócio e ações do serviço | Publicado |
-| Início do cliente e nova solicitação | Publicado |
-| Cadastro em abas, com desativar e reativar | Publicado em 24/12, a testar |
-| Detalhe da solicitação, comentários e anexos | Publicado |
-| Painel do assistente | Publicado |
-| Portal do administrador (assistentes, clientes, solicitações) | Em construção |
-| Painel do gestor com indicadores | A fazer |
-| Agenda com componente do Forge (calendário) | A fazer |
+| ![Início do cliente com a solicitação criada](docs/prints/01-cliente-solicitacao-criada.jpg) | ![Detalhe da solicitação em andamento](docs/prints/02-assistente-muda-status.jpg) |
+
+| Cliente vê o novo status | Agenda do cliente |
+|---|---|
+| ![Início do cliente com status em andamento](docs/prints/03-cliente-ve-status.jpg) | ![Agenda semanal com um compromisso](docs/prints/04-cliente-agenda.jpg) |
+
+| Painel do assistente | Dashboard do gestor |
+|---|---|
+| ![Painel do assistente](docs/prints/05-assistente-painel.jpg) | ![Dashboard do gestor com gráfico](docs/prints/06-gestor-dashboard.jpg) |
 
 ## Arquitetura
 
-Arquitetura em camadas (Canvas) no OutSystems Developer Cloud (ODC).
+Arquitetura em camadas (Architecture Canvas) no OutSystems Developer Cloud (ODC).
 
 | Camada | Aplicação | Conteúdo |
 |---|---|---|
 | Interface | `AIRAOS` | Telas de cada perfil, tema e login |
 | Core | `AIRAOS_Core` | Entidades, listas fixas, *service actions* e timers |
-| Foundation | Componentes reutilizáveis | OutSystems UI, gráficos e componentes do Forge |
+| Foundation | `AIRAOS_Foundation` | Biblioteca reutilizável: bloco `StatusPill` e ação `DataHoraJapao` |
 
-A interface lê as entidades do Core; toda gravação passa por *service actions*, que aplicam as regras de negócio.
+`AIRAOS` usa o Core e a Foundation; nenhuma camada de baixo depende da de cima.
+
+Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
+
+- Criar o acesso do cliente e enviar o código por e-mail são regras que ficaram no `AIRAOS`.
+- O tema visual continua no `AIRAOS`, e não na Foundation.
 
 ## Regras principais
 
@@ -50,50 +76,45 @@ A interface lê as entidades do Core; toda gravação passa por *service actions
 - O cliente vê apenas os próprios registros.
 - Cada usuário tem no máximo um perfil ativo entre cliente e assistente.
 - Cadastros são desativados, nunca apagados.
-- O pagamento é simulado; o app não movimenta dinheiro nem guarda senhas.
+- O app não movimenta dinheiro, e o gestor nunca define nem vê a senha do cliente.
 
 ## Automação
 
-- Prioridade automática pelo prazo.
-- Timers diários: solicitações atrasadas e lembrete de compromisso.
+| Automação | Situação |
+|---|---|
+| Prioridade automática pelo prazo | Publicada |
+| Criação do usuário e do perfil no cadastro do cliente | Testada |
+| E-mail com código para definir a senha | Publicado, não testado |
+| Timers diários (solicitações atrasadas e lembrete de compromisso) | Publicados, não testados |
 
 ## Tecnologias
 
-- OutSystems Developer Cloud (ODC) e Mentor
-- Claude Code (análise, modelagem e construção assistida)
-- ChatGPT (ilustrações e diagramas, com revisão)
+- OutSystems Developer Cloud (ODC): ODC Studio e Mentor
+- OutSystems UI e OutSystems Charts
+- Componente do Forge: `EventCalendar` 1.6.0, de António Pereira (licença MIT)
+- IA no desenvolvimento: Mentor e Claude Code (análise, modelagem e construção assistida)
+- IA nas imagens: ilustrações e diagramas gerados no ChatGPT, com revisão
 
 ## Aplicação
 
 https://personal-zsfcs1md-dev.outsystems.app/AIRAOS (ambiente de desenvolvimento, exige login)
 
-## Protótipos
-
-Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores à construção e podem diferir das telas finais.
-
 ## Como testar
 
-1. Ter um usuário de cada perfil no ambiente (os acessos são entregues à parte, não ficam no repositório).
-2. **Gestor:** em Cadastros, registrar um cliente e um assistente.3. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar.
-4. **Cliente:** abrir o detalhe da solicitação e comentar.
-5. **Assistente:** no painel, abrir a solicitação, mudar o status e responder.
-6. **Administrador:** entrar, abrir Cadastros, desativar e reativar um cadastro.
+É preciso ter no ambiente um usuário de cada perfil. Os acessos são entregues à parte e não ficam no repositório.
 
-## Testes e ajustes
+1. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar uma vez. O pedido aparece no Início como *Não iniciada*.
+2. **Assistente:** no Painel, abrir a solicitação e mudar o status para *Em andamento*.
+3. **Cliente:** no Início, conferir o novo status.
+4. **Cliente:** na Agenda, criar um compromisso e depois mudar o horário.
+5. **Gestor:** ver o gráfico no Dashboard e, em Cadastros, registrar um cliente com um e-mail ainda não usado.
 
-Primeiro teste em 23/12/2026. Ajustes publicados em 24/12/2026, **ainda a testar**:
+## Protótipos
 
-| Problema encontrado | Ajuste |
-|---|---|
-| Campo de usuário fora dos formulários e sem opção de desativar | Abas Cliente e Assistente, com desativar e reativar |
-| Mesmo usuário como cliente e como assistente | Bloqueio de perfil duplo |
-| Clique duplo criava registros repetidos | Botões desabilitados durante o envio |
-| Primeira gravação podia exceder o tempo limite | Tempo limite de 30 segundos |
-| Botão de anexo repetido | Um único botão |
-| Administrador não passava do login | Login reconhece o papel Administrador |
+Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores à construção e mostram também ideias que não entraram nesta versão.
 
 ## Limitações conhecidas
 
 - O bloqueio de acesso aos registros de outros clientes é feito nas telas; as entidades do Core permitem leitura por usuários autenticados.
 - A marca de solicitação atrasada é atualizada uma vez por dia.
-- A opção vazia de alguns seletores ainda não mostra o texto "Selecione".
+- Algumas listas de seleção começam com `0`, em vez de "Selecione".
