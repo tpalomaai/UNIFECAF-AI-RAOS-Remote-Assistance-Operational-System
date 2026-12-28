@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Versão 0.8.0, em 27/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+> Versão 0.9.3, em 28/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
 
 ## Problema
 
@@ -27,7 +27,7 @@ Serviços: agendamento de consultas e exames, organização financeira doméstic
 | Gestor | Dashboard com gráfico de solicitações por status | Publicado |
 | Gestor | Cadastro de cliente num passo só | Testado |
 | Gestor | Cadastro de assistente num passo só, com desativar e reativar | Publicado; cadastro **ainda não testado** |
-| Cliente novo | Definir a própria senha com código enviado por e-mail | Publicado, **ainda não testado** |
+| Cliente | **Criar conta**: o próprio cliente se cadastra, com consentimento, e cria a senha com um código recebido por e-mail | Publicado; **ainda não testado de ponta a ponta** |
 
 ## Fluxo principal
 
@@ -66,7 +66,7 @@ Arquitetura em camadas (Architecture Canvas) no OutSystems Developer Cloud (ODC)
 
 Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 
-- Criar o acesso do cliente e enviar o código por e-mail são regras que ficaram no `AIRAOS`.
+- Criar o acesso e enviar e-mails são regras que ficaram no `AIRAOS`.
 - O tema visual continua no `AIRAOS`, e não na Foundation.
 
 ## Regras principais
@@ -75,6 +75,7 @@ Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 - A prioridade é definida automaticamente pelo prazo.
 - Solicitações são canceladas, nunca apagadas.
 - O cliente vê apenas os próprios registros.
+- O cliente pode criar a própria conta, sempre com o perfil de cliente e com consentimento obrigatório. Assistentes só são cadastrados pelo gestor ou pelo administrador.
 - Cada usuário tem no máximo um perfil ativo entre cliente e assistente.
 - Cadastros são desativados, nunca apagados.
 - O app não movimenta dinheiro, e o gestor nunca define nem vê a senha do cliente.
@@ -84,8 +85,9 @@ Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 | Automação | Situação |
 |---|---|
 | Prioridade automática pelo prazo (Alta até 2 dias, Média de 3 a 7, Baixa acima de 7) | Testada |
-| Criação do usuário e do perfil no cadastro do cliente | Testada |
-| E-mail com código para definir a senha | Publicado, não testado |
+| Criação do usuário e do perfil no cadastro feito pelo gestor | Testada |
+| Criação do perfil no cadastro feito pelo próprio cliente | Publicada, não testada |
+| E-mails de boas-vindas e de código para criar a senha | Publicados, não testados |
 | Timers diários (solicitações atrasadas e lembrete de compromisso) | Publicados, não testados |
 
 ## Tecnologias
@@ -118,4 +120,5 @@ Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores �
 
 - O bloqueio de acesso aos registros de outros clientes é feito nas telas; as entidades do Core permitem leitura por usuários autenticados.
 - A marca de solicitação atrasada é atualizada uma vez por dia.
+- O cadastro pelo próprio cliente e o recebimento do código por e-mail ainda não foram testados.
 - Algumas listas de seleção começam com `0`, em vez de "Selecione".

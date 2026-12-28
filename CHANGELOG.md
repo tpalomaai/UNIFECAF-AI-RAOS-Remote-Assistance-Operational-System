@@ -8,6 +8,25 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.9.3 — 28/12/2026
+`AIRAOS` revisão 33 · `AIRAOS_Core` revisão 6 · `AIRAOS_Foundation` 0.1.0
+
+- Botão **Continuar** do cadastro deixa de ser cortado em telas baixas.
+
+## 0.9.2 — 28/12/2026
+
+- Primeira tentativa de correção do botão cortado, sem efeito.
+
+## 0.9.1 — 28/12/2026
+
+- O cadastro do cliente pede só os campos obrigatórios: nome, sobrenome, e-mail e consentimento.
+
+## 0.9.0 — 28/12/2026
+`AIRAOS_Core` revisão 6
+
+- Tela **Criar conta**: o próprio cliente se cadastra e cria a senha com um código recebido por e-mail. Substitui a tela Definir senha.
+- Pendente: o cadastro ainda não foi testado de ponta a ponta.
+
 ## 0.8.0 — 27/12/2026
 `AIRAOS` revisão 29 · `AIRAOS_Core` revisão 5 · `AIRAOS_Foundation` 0.1.0
 
