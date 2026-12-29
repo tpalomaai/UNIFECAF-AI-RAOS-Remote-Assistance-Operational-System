@@ -8,6 +8,10 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.9.5 — 29/12/2026
+
+- Parte teórica em PDF na pasta `docs`, com link no README.
+
 ## 0.9.4 — 29/12/2026
 
 - README: links do projeto, usuários de teste e como testar, no início.

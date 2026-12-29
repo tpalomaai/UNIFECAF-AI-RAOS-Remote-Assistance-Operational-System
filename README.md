@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Versão 0.9.4, em 29/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+> Versão 0.9.5, em 29/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
 
 ## Links do projeto
 
@@ -10,6 +10,7 @@ Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF
 |---|---|
 | Acesse o app | https://personal-zsfcs1md-dev.outsystems.app/AIRAOS |
 | Vídeo de apresentação | https://www.youtube.com/watch?v=oRGb8Xqt0RI |
+| Parte teórica (PDF) | [AI-RAOS-parte-teorica.pdf](docs/AI-RAOS-parte-teorica.pdf) |
 | Código e documentação no GitHub | https://github.com/tpalomaai/UNIFECAF-AI-RAOS-Remote-Assistance-Operational-System |
 
 ## Usuários para teste
