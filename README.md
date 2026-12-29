@@ -2,7 +2,7 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Versão 0.9.5, em 29/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+> Versão 0.9.6, em 29/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
 
 ## Links do projeto
 
@@ -10,8 +10,18 @@ Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF
 |---|---|
 | Acesse o app | https://personal-zsfcs1md-dev.outsystems.app/AIRAOS |
 | Vídeo de apresentação | https://www.youtube.com/watch?v=oRGb8Xqt0RI |
-| Parte teórica (PDF) | [AI-RAOS-parte-teorica.pdf](docs/AI-RAOS-parte-teorica.pdf) |
+| Parte teórica (PDF) | [AI-RAOS-parte-teorica.pdf](AI-RAOS-parte-teorica.pdf) |
 | Código e documentação no GitHub | https://github.com/tpalomaai/UNIFECAF-AI-RAOS-Remote-Assistance-Operational-System |
+
+## O que há neste repositório
+
+| Item | Conteúdo |
+|---|---|
+| [Parte teórica](AI-RAOS-parte-teorica.pdf) | Decisões do projeto, em PDF |
+| [Como foi criado](PROCESSO.md) | Resumo do processo de criação e desenvolvimento |
+| [Histórico de versões](CHANGELOG.md) | O que mudou em cada versão |
+| [Prints](prints) | Telas da aplicação |
+| [Extras](extras) | Wireframes e tema visual |
 
 ## Usuários para teste
 
@@ -75,15 +85,15 @@ Todos com dados fictícios.
 
 | Cliente cria a solicitação | Assistente muda o status |
 |---|---|
-| ![Início do cliente com a solicitação criada](docs/prints/01-cliente-solicitacao-criada.jpg) | ![Detalhe da solicitação em andamento](docs/prints/02-assistente-muda-status.jpg) |
+| ![Início do cliente com a solicitação criada](prints/01-cliente-solicitacao-criada.jpg) | ![Detalhe da solicitação em andamento](prints/02-assistente-muda-status.jpg) |
 
 | Cliente vê o novo status | Agenda do cliente |
 |---|---|
-| ![Início do cliente com status em andamento](docs/prints/03-cliente-ve-status.jpg) | ![Agenda semanal com um compromisso](docs/prints/04-cliente-agenda.jpg) |
+| ![Início do cliente com status em andamento](prints/03-cliente-ve-status.jpg) | ![Agenda semanal com um compromisso](prints/04-cliente-agenda.jpg) |
 
 | Painel do assistente | Dashboard do gestor |
 |---|---|
-| ![Painel do assistente](docs/prints/05-assistente-painel.jpg) | ![Dashboard do gestor com gráfico](docs/prints/06-gestor-dashboard.jpg) |
+| ![Painel do assistente](prints/05-assistente-painel.jpg) | ![Dashboard do gestor com gráfico](prints/06-gestor-dashboard.jpg) |
 
 ## Arquitetura
 
@@ -133,7 +143,7 @@ Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 
 ## Protótipos
 
-Wireframes por perfil em [`docs/wireframes`](docs/wireframes). São anteriores à construção e mostram também ideias que não entraram nesta versão.
+Wireframes por perfil em [`extras/wireframes`](extras/wireframes). São anteriores à construção e mostram também ideias que não entraram nesta versão.
 
 ## Limitações conhecidas
 
