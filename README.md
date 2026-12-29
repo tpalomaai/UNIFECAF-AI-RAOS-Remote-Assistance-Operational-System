@@ -2,7 +2,39 @@
 
 Projeto da disciplina **Desenvolvimento de Aplicações Web Low Code** (UNIFECAF).
 
-> Versão 0.9.3, em 28/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+> Versão 0.9.4, em 29/12/2026. Histórico em [CHANGELOG.md](CHANGELOG.md).
+
+## Links do projeto
+
+| Título | Link |
+|---|---|
+| Acesse o app | https://personal-zsfcs1md-dev.outsystems.app/AIRAOS |
+| Vídeo de apresentação | https://www.youtube.com/watch?v=oRGb8Xqt0RI |
+| Código e documentação no GitHub | https://github.com/tpalomaai/UNIFECAF-AI-RAOS-Remote-Assistance-Operational-System |
+
+## Usuários para teste
+
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Cliente | airaos.clienteteste@gmail.com | Cliente123456 |
+| Assistente | airaos.assistenteteste@gmail.com | Assistente123456 |
+| Gestor | tpaloma.ai@gmail.com | Gestor123456 |
+
+São contas de demonstração, com dados fictícios. A aplicação está no ambiente de desenvolvimento.
+
+## Como acessar e testar
+
+1. Abrir o link **Acesse o app**.
+2. Na tela de login, informar o e-mail e a senha do perfil desejado.
+3. Para trocar de perfil, sair da conta antes, ou usar uma janela anônima.
+
+Roteiro sugerido:
+
+1. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente (Assistente Teste) e enviar uma vez. O pedido aparece no Início como *Não iniciada*.
+2. **Assistente:** no Painel, abrir a solicitação e mudar o status para *Em andamento*.
+3. **Cliente:** no Início, conferir o novo status.
+4. **Cliente:** na Agenda, criar um compromisso e depois mudar o horário.
+5. **Gestor:** ver o gráfico no Dashboard e, em Cadastros, registrar um cliente com um e-mail ainda não usado.
 
 ## Problema
 
@@ -97,20 +129,6 @@ Duas escolhas fogem do modelo, para evitar retrabalho no prazo:
 - Componente do Forge: `EventCalendar` 1.6.0, de António Pereira (licença MIT)
 - IA no desenvolvimento: Mentor e Claude Code (análise, modelagem e construção assistida)
 - IA nas imagens: ilustrações e diagramas gerados no ChatGPT, com revisão
-
-## Aplicação
-
-https://personal-zsfcs1md-dev.outsystems.app/AIRAOS (ambiente de desenvolvimento, exige login)
-
-## Como testar
-
-É preciso ter no ambiente um usuário de cada perfil. Os acessos são entregues à parte e não ficam no repositório.
-
-1. **Cliente:** em Nova solicitação, escolher categoria, prazo e assistente e enviar uma vez. O pedido aparece no Início como *Não iniciada*.
-2. **Assistente:** no Painel, abrir a solicitação e mudar o status para *Em andamento*.
-3. **Cliente:** no Início, conferir o novo status.
-4. **Cliente:** na Agenda, criar um compromisso e depois mudar o horário.
-5. **Gestor:** ver o gráfico no Dashboard e, em Cadastros, registrar um cliente com um e-mail ainda não usado.
 
 ## Protótipos
 

@@ -8,6 +8,10 @@ Versionamento semântico: **MAIOR.MENOR.CORREÇÃO**.
 
 Cada publicação no ODC leva a versão no início da mensagem, por exemplo: `v0.3.0 - Tela de clientes do administrador`.
 
+## 0.9.4 — 29/12/2026
+
+- README: links do projeto, usuários de teste e como testar, no início.
+
 ## 0.9.3 — 28/12/2026
 `AIRAOS` revisão 33 · `AIRAOS_Core` revisão 6 · `AIRAOS_Foundation` 0.1.0
 
